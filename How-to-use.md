@@ -33,8 +33,8 @@ Public Sub scheduleRun()
         .runFlow "Flow_Name_You_Wanna_Execute"
     End With
 End Sub
-</pre>
-<p>Exaple（例）</p>
+</pre><br/>
+<p>Exaple2（例2）</p>
 When setting windowTitle property<br/>
 windowTitleを設定する場合
 <pre>
