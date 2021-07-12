@@ -34,6 +34,17 @@ Public Sub scheduleRun()
     End With
 End Sub
 </pre>
+<p>Exaple（例）</p>
+When setting windowTitle property<br/>
+windowTitleを設定する場合
+<pre>
+Public Sub scheduleRun()
+    With New PadFlowLauncher
+        .windowTitle = "Power Automate Desktop"
+        .runFlow "Flow_Name_You_Wanna_Execute"
+    End With
+End Sub
+</pre>
 
 > If your environment requires it, set the windowTile, PADexePath, buttonName Properties.<br/>
 > The default is the Japanese environment settings.<br/>
